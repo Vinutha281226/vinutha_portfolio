@@ -1,0 +1,26 @@
+body {
+    scroll-behavior: smooth;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to bottom right, #4c7cff, #6ea8ff);
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero .highlight {
+    color: #ffeb3b;
+}
+
+/* SKILLS CARDS */
+.skill-card {
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* PROJECT CARDS */
+.card {
+    border-radius: 12px;
+}
